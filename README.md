@@ -78,11 +78,11 @@ Total            1,057                  196
 
 The completed timeline should contain the following records based on the timestamp conversions used in this investigation:
 
-| Artifact Family | Records |
-| Browser History | 506 |
-| Recent Documents | 17 |
-| Windows Event Logs | 196 |
-| Total | 719 |
+| Artifact Family    | Records |
+| Browser History    |     506 |
+| Recent Documents   |      17 |
+| Windows Event Logs |     196 |
+| Total              |     719 |
 
 ## Troubleshooting
 - **Incomplete Autopsy export:** If the CSV export does not include all records, use Generate Report and select Excel Report instead.
